@@ -1,4 +1,4 @@
-# Student Card API
+# Proyecto: Student Card API
 
 Mini API desarrollada con FastAPI para consultar, registrar y filtrar estudiantes.
 
